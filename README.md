@@ -1,4 +1,4 @@
-# WebCraft Studio — Application de prise de rendez-vous
+# Creno — Application de prise de rendez-vous
 
 Application web Laravel de gestion de rendez-vous pour un professionnel indépendant
 (coiffeur, médecin, garagiste, ou autre praticien).
@@ -129,7 +129,7 @@ Le `DatabaseSeeder` crée les comptes suivants (mot de passe identique : `passwo
 
 | Rôle | Email | Mot de passe |
 |------|-------|--------------|
-| Administrateur | `admin@webcraft.test` | `password` |
+| Administrateur | `admin@creno.test` | `password` |
 | Clients | 5 clients générés aléatoirement | `password` |
 
 Le seeder crée également : des créneaux futurs, quelques créneaux passés, et plusieurs

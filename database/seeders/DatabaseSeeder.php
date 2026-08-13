@@ -17,8 +17,8 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $admin = User::factory()->admin()->create([
-            'name' => 'Administrateur',
-            'email' => 'admin@webcraft.test',
+            'name' => 'Admin',
+            'email' => 'admin@creno.test',
             'password' => 'password',
         ]);
 

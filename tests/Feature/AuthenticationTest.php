@@ -14,7 +14,7 @@ class AuthenticationTest extends TestCase
     {
         $this->get(route('home'))
             ->assertOk()
-            ->assertSee('WebCraft Studio');
+            ->assertSee('Creno');
     }
 
     public function test_un_visiteur_peut_consulter_la_page_d_inscription(): void
